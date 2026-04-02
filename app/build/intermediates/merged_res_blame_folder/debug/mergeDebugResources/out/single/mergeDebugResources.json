@@ -1,0 +1,870 @@
+[
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_trophy.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\trophy.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_baseline_visibility_24.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\baseline_visibility_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_hat.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\hat.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_item_challenge_template.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\item_challenge_template.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_fragment_jars.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\fragment_jars.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_color_circle.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\color_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_badge_completed.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\badge_completed.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\color_chip_background_selector.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\color\\chip_background_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_home.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_home.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_book.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\book.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_color_swatch_square_unselected.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\color_swatch_square_unselected.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_visual_reports.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_visual_reports.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_1.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_1.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_achieve.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\achieve.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_home.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\home.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_dialog_new_transaction.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\dialog_new_transaction.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_activity_change_password.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\activity_change_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_item_unpaid_bill.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\item_unpaid_bill.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bg_flexible_badge.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bg_flexible_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_item_participant.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\item_participant.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_notifications.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_notifications.xml"
+    },
+    {
+        "merged": "com.example.fintrac.app-debug-63:/layout_dialog_notifications.xml.flat",
+        "source": "com.example.fintrac.app-main-65:/layout/dialog_notifications.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_circle_background.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\circle_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_clock.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_clock.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_button_rounded_outline.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\button_rounded_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bg_icon_unselected.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bg_icon_unselected.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_dialog_add_money.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\dialog_add_money.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_trending_up_white.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_trending_up_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_activity_subscription.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\activity_subscription.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_dialog_challenge_completed.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\dialog_challenge_completed.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\color_bottom_nav_icon_tint_selector.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\color\\bottom_nav_icon_tint_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_edittext_background.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\edittext_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_activity_sign_in.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\activity_sign_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_dialog_premium_promo.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\dialog_premium_promo.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bg_icon_selected.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bg_icon_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_rounded_background_8dp.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\rounded_background_8dp.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_dialog_choose_avatar.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\dialog_choose_avatar.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_savings.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\savings.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_activity_edit_profile.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\activity_edit_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_dialog_notification_details.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\dialog_notification_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_goal.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_goal.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_jars.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\jars.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_fragments_custom_challenge_dialog.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\fragments_custom_challenge_dialog.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_dialog_create_jar.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\dialog_create_jar.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_coffee.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_coffee.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_trending_up.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_trending_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_coffee.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\coffee.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_wifi.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_wifi.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_arrow_forward.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_arrow_forward.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_item_notification.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\item_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_car.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\car.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bg_shared_badge.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bg_shared_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_phone.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\phone.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_button_outline_background.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\button_outline_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_18.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_18.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_buttom_outline_small.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\buttom_outline_small.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_facebook.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_facebook.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_arrow_down.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_arrow_down.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_button_rounded_blue.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\button_rounded_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\color_bottom_nav_text_color.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\color\\bottom_nav_text_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bg_color_selected.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bg_color_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_gradient_sunset.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\gradient_sunset.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_netflix.jpg.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\netflix.jpg"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_10.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_10.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_dialog_color_picker.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\dialog_color_picker.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_item_transaction.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\item_transaction.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bottom_nav_item_background.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bottom_nav_item_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_3.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_3.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bills.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bills.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bg_mandatory_badge.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bg_mandatory_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_water.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_water.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_dialog_notifications.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\dialog_notifications.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_progress_bar_red.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\progress_bar_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\color_chip_stroke_selector.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\color\\chip_stroke_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_badge_active.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\badge_active.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_custom_color.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_custom_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_icon_selected_background.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\icon_selected_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_info.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_laptop.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\laptop.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_rounded_tab_background.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\rounded_tab_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_add_person.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_add_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_active.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\active.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_tshirt.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\tshirt.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_tag_background.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\tag_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_google.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_google.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_item_notification_reminder.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\item_notification_reminder.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_activity_otp_verification.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\activity_otp_verification.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bg_input_dark.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bg_input_dark.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_arrow_up.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_arrow_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\color_bottom_nav_text_tint.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\color\\bottom_nav_text_tint.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_calendar.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_calendar.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_image.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_image.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_dialog_bill_details.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\dialog_bill_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_activity_shared_jars_details.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\activity_shared_jars_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_shopping_cart.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_shopping_cart.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_item_participant_row.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\item_participant_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_11.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_11.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_color_swatch_square.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\color_swatch_square.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_gift.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_gift.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_burger.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\burger.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_lunchbox.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_lunchbox.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_2.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_2.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_baseline_visibility_off_24.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\baseline_visibility_off_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_cloth.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\cloth.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_settings.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\settings.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_activity_activity_log.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\activity_activity_log.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_item_challenge.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\item_challenge.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bg_color_shape.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bg_color_shape.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_circle_background_blue.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\circle_background_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_fragment_settings.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\fragment_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_circle_background_purple.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\circle_background_purple.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_8.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_8.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bottom_sheet_background.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bottom_sheet_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_15.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_15.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_arrow_back.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_arrow_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_facebook_logo_icon_147291.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\facebook_logo_icon_147291.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_activity_dashboard.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_circle.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_fragment_history.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\fragment_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_7.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_7.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_house.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\house.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\color_chip_state_list.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\color\\chip_state_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_20.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_20.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_9.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_9.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_16.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_16.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_back.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_12.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_12.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_dialog_background.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\dialog_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_dialog_add_bill.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\dialog_add_bill.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_13.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_13.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_6.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_6.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bills_icon.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bills_icon.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_color_swatch.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\color_swatch.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_offline.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_offline.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bg_color_circle.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bg_color_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_history.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\history.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_dialog_profile_menu.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\dialog_profile_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bg_dashed_border.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bg_dashed_border.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_wallet.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_wallet.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_item_upcoming_bill.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\item_upcoming_bill.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_social_button_background.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\social_button_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_airplane.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\airplane.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_dialog_challenge_detail.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\dialog_challenge_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_chart_placeholder.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\chart_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_activity_archives.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\activity_archives.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_school.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_school.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_item_bill.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\item_bill.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_item_jar_activity.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\item_jar_activity.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_item_jar.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\item_jar.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_input_field_background.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\input_field_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_4.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_4.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_controller.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\controller.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_smart_savings.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_smart_savings.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_dialog_wallet_limit.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\dialog_wallet_limit.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_activity_log_in.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\activity_log_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_savings.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_savings.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_rounded_border_background.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\rounded_border_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_item_spinner_selected.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\item_spinner_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_fragment_bills.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\fragment_bills.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_moon.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_moon.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_circle_background_green.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\circle_background_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_item_archive_card.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\item_archive_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_logo.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\logo.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_19.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_19.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bottom_sheet_handle.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bottom_sheet_handle.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_color_swatch_square_selected.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\color_swatch_square_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_icon_background.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\icon_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_email.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_email.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_button_background.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\button_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_close.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_close.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_sweets.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_sweets.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_secure.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_secure.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bg_input_rounded.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bg_input_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_item_history.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\item_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_dialog_invite.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\dialog_invite.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_piggy.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\piggy.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_color_circle_selected.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\color_circle_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bg_rounded_white.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bg_rounded_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_visibility.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_visibility.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_circle_background_placeholder.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\circle_background_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_gradient_ocean.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\gradient_ocean.xml"
+    },
+    {
+        "merged": "com.example.fintrac.app-debug-63:/layout_item_notification_reminder.xml.flat",
+        "source": "com.example.fintrac.app-main-65:/layout/item_notification_reminder.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bg_color_solid.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bg_color_solid.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_5.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_5.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_bg_rounded_tag.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\bg_rounded_tag.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_badge_not_started.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\badge_not_started.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_fragments_template_dialog.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\fragments_template_dialog.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_track_expenses.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_track_expenses.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_avatar_14.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\avatar_14.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_dialog_overdue_jar.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\dialog_overdue_jar.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_circle_background_orange.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\circle_background_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\layout_fragment_challenge.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\layout\\fragment_challenge.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-debug-63:\\drawable_ic_target.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.fintrac.app-main-65:\\drawable\\ic_target.xml"
+    }
+]
